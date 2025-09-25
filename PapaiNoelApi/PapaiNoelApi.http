@@ -1,0 +1,6 @@
+@PapaiNoelApi_HostAddress = http://localhost:5198
+
+GET {{PapaiNoelApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
